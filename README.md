@@ -26,5 +26,7 @@ Assigned employees (ex: HRuser01, ITuser01) to OUs and GS groups
 Different GS groups allowed for different access for different departments, allowing for Least Privilege 
 
 ## File Share and Access Control:
-
+Created the "Accounting" folder on DC01 and shared it to the network  
+First granted GS_Acccounting SMB share read and write permissions, as well as NTFS modify permissions  
+![Accounting Share Permissions](Screenshots/File%20share%access20%permissions.png)
 
