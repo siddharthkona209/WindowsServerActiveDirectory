@@ -32,5 +32,5 @@ Different GS groups allowed for different access for different departments, allo
 Created the "Accounting" folder on DC01 and shared it to the network  
 First granted GS_Acccounting SMB share read and write permissions as well as NTFS modify permissions, contrasted with an IT user who would not have those same permissions
 
-| <img src="Screenshots/File%20share%20access%20permissions.png" width="49%" alt="Accounting employee effective access"> | <img src="Screenshots/File%20share%20access%20permissions%282%29.png" width="49%" alt="IT employee effective access"> |
+| <img src="Screenshots/File%20share%20access%20permissions.png" width="49%" alt="Accounting employee effective access"> | <img src="Screenshots/File%20share%20access%20permissions%282%29.png" width="45%" alt="IT employee effective access"> |
 
