@@ -12,7 +12,6 @@ A few of the domain management highlights of the lab included:
 Hypervisor: Oracle VirtualBox
 
 Domain Controller: DC01
-
 DC IP: 10.10.10.10
 
 Workstation: PC01
