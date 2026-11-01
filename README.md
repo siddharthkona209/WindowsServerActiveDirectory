@@ -9,26 +9,20 @@ A few of the domain management highlights of the lab included:
 - Explored Domain GPO's related to Login security, writing powershell script to track and alert based on login attempt counts
 
 ## Architecture:
-Hypervisor: Oracle VirtualBox
-
-Domain Controller: DC01
-DC IP: 10.10.10.10
-
-Workstation: PC01
-
-PC IP: 10.10.10.20
-
+Hypervisor: Oracle VirtualBox  
+Domain Controller: DC01  
+DC IP: 10.10.10.10  
+Workstation: PC01  
+PC IP: 10.10.10.20  
 AD Domain: corp.example.test
 
 ## Configuration:
-Created an OU structure within corp.example.test sorting users, workstations, and corresponding global security groups
-
+Created an OU structure within corp.example.test sorting users, workstations, and corresponding global security groups  
 Accounting, HR, and IT OUs with respective security groups (GS_IT, GS_HR, GS_Accounting)
 
 ![Organizational Unit Structure](Screenshots/Directory%20Creation.png)
 ![Departmental Security Groups](Screenshots/Directory%20Security%20Groups.png)
-Assigned employees (ex: HRuser01, ITuser01) to OUs and GS groups
-
+Assigned employees (ex: HRuser01, ITuser01) to OUs and GS groups  
 Different GS groups allowed for different access for different departments, allowing for Least Privilege 
 
 ## File Share and Access Control:
