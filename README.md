@@ -27,8 +27,5 @@ Different GS groups allowed for different access for different departments, allo
 
 ## File Share and Access Control:
 Created the "Accounting" folder on DC01 and shared it to the network  
-First granted GS_Acccounting SMB share read and write permissions as well as NTFS modify permissions
-![Accounting File Access Permissions](Screenshots/File%20share%20access%20permissions.png)
-Contrasted with an IT user, who would not have those same permissions
-![IT File Access Permissions](Screenshots/File%20share%20access%20permissions(2).png)
-
+First granted GS_Acccounting SMB share read and write permissions as well as NTFS modify permissions, contrasted with an IT user who would not have those same permissions
+<img width="849" height="218" alt="image" src="https://github.com/user-attachments/assets/e581eb25-b496-46ee-a86c-e7dc62fad314" />
