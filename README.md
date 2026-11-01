@@ -20,12 +20,17 @@ AD Domain: corp.example.test
 Created an OU structure within corp.example.test sorting users, workstations, and corresponding global security groups  
 Accounting, HR, and IT OUs with respective security groups (GS_IT, GS_HR, GS_Accounting)
 
-![Organizational Unit Structure](Screenshots/Directory%20Creation.png)
-![Departmental Security Groups](Screenshots/Directory%20Security%20Groups.png)
+<p align="center">
+  <img src="Screenshots/Directory%20Creation.png" width="45%" alt="Active Directory OU structure">
+  <img src="Screenshots/Directory%20Security%20Groups.png" width="45%" alt="Active Directory security groups">
+</p>
+
 Assigned employees (ex: HRuser01, ITuser01) to OUs and GS groups  
 Different GS groups allowed for different access for different departments, allowing for Least Privilege 
 
 ## File Share and Access Control:
 Created the "Accounting" folder on DC01 and shared it to the network  
 First granted GS_Acccounting SMB share read and write permissions as well as NTFS modify permissions, contrasted with an IT user who would not have those same permissions
+
 | <img src="Screenshots/File%20share%20access%20permissions.png" width="350" alt="Accounting employee effective access"> | <img src="Screenshots/File%20share%20access%20permissions%282%29.png" width="350" alt="IT employee effective access"> |
+
